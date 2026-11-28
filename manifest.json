@@ -1,12 +1,14 @@
+
 {
   "id": "iclovr.texas-time",
   "name": "Texas Time",
-  "description": "Uses America/Chicago as the default timezone for JavaScript date formatting in Discord.",
+  "description": "Displays Discord dates and times using the Texas Central timezone.",
   "authors": [
     {
-      "name": "iclovr"
+      "name": "iclovr",
+      "id": "882446622938775654"
     }
   ],
-  "version": "1.0.0",
-  "main": "index.js"
+  "version": "1.0.1",
+  "main": "index.tsx"
 }
